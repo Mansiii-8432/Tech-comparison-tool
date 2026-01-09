@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tech Stack Comparison Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Tech Stack Comparison Tool</h1>
+    <p class="subtitle">Select any two technologies to compare</p>
+
+    <div class="selectors">
+        <select id="tech1">
+            <option value="">Select Technology 1</option>
+            <option value="react">React</option>
+            <option value="angular">Angular</option>
+            <option value="node">Node.js</option>
+            <option value="django">Django</option>
+            <option value="spring">Spring Boot</option>
+        </select>
+
+        <select id="tech2">
+            <option value="">Select Technology 2</option>
+            <option value="react">React</option>
+            <option value="angular">Angular</option>
+            <option value="node">Node.js</option>
+            <option value="django">Django</option>
+            <option value="spring">Spring Boot</option>
+        </select>
+    </div>
+
+    <button id="compareBtn">Compare Now</button>
+
+    <div id="result" class="hidden">
+        <div class="card" id="card1"></div>
+        <div class="card" id="card2"></div>
+    </div>
+
+    <div id="finalResult" class="hidden recommendation"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
